@@ -1,4 +1,6 @@
-VSCode style snippets
+# VSCode style snippets
+
+codebase_panel.json
 ```json
 {
   "all_file": {
