@@ -1,4 +1,4 @@
-# VSCode style snippets
+# VSCode Style Snippets
 
 codebase_panel.json
 ```json
